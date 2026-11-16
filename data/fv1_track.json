@@ -268,7 +268,29 @@
    "invested": 1.0,
    "rot_ret": -0.073182,
    "bill_ret": 0.000762
+  },
+  {
+   "date": "2026-11-06",
+   "nav_rot": 91.5661,
+   "nav_blend": 98.522,
+   "w_eff": 0.3033,
+   "picks": [
+    "DAL",
+    "DE",
+    "HPE",
+    "ILMN",
+    "MPC",
+    "MRNA",
+    "NEM",
+    "OKTA",
+    "TGT",
+    "VLO"
+   ],
+   "breadth": 0.407,
+   "invested": 1.0,
+   "rot_ret": 0.016535,
+   "bill_ret": 0.000767
   }
  ],
- "last_run_utc": "2026-11-07T00:32:07.502196+00:00"
+ "last_run_utc": "2026-11-16T00:28:59.214526+00:00"
 }
