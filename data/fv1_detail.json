@@ -1,5 +1,5 @@
 {
- "computed_at_utc": "2026-11-16T00:32:54.234911+00:00",
+ "computed_at_utc": "2026-11-21T00:32:59.806727+00:00",
  "label": "SEEN data - the record of the design, not validation; cash-equity basis, dividends excluded",
  "w": 0.3,
  "margin": 0.02,
@@ -1091,7 +1091,8 @@
   "2026-10-16",
   "2026-10-23",
   "2026-10-30",
-  "2026-11-06"
+  "2026-11-06",
+  "2026-11-13"
  ],
  "equity": {
   "rotation": [
@@ -2182,7 +2183,8 @@
    16.91788,
    16.7318,
    15.50733,
-   15.76376
+   15.76376,
+   14.22494
   ],
   "blend": [
    1.00721,
@@ -3272,7 +3274,8 @@
    3.54449,
    3.53577,
    3.46728,
-   3.48634
+   3.48634,
+   3.38505
   ],
   "hurdle": [
    1.00117,
@@ -4362,7 +4365,8 @@
    2.15758,
    2.16008,
    2.16255,
-   2.16504
+   2.16504,
+   2.16759
   ],
   "spy": [
    1.0,
@@ -5452,160 +5456,161 @@
    5.94246,
    5.91693,
    5.88384,
-   5.72477
+   5.72477,
+   5.87333
   ]
  },
  "stats": {
   "rotation": {
-   "cagr": 0.1409,
+   "cagr": 0.1352,
    "max_dd": -0.4602,
-   "sharpe": 0.619
+   "sharpe": 0.6
   },
   "blend": {
-   "cagr": 0.0615,
+   "cagr": 0.06,
    "max_dd": -0.1511,
-   "sharpe": 0.768
+   "sharpe": 0.748
   },
   "spy": {
-   "cagr": 0.087,
+   "cagr": 0.0882,
    "max_dd": -0.5591,
-   "sharpe": 0.56
+   "sharpe": 0.567
   }
  },
  "horizons": [
   {
    "label": "1y",
    "blend": {
-    "cagr": 0.0533,
-    "excess": 0.0158,
-    "beats_hurdle": false,
-    "max_dd": -0.0596,
-    "vol": 0.1025,
-    "sharpe": 0.557
+    "cagr": 0.0641,
+    "excess": 0.0265,
+    "beats_hurdle": true,
+    "max_dd": -0.0819,
+    "vol": 0.099,
+    "sharpe": 0.676
    },
    "rotation": {
-    "cagr": 0.0559,
-    "excess": 0.0183,
-    "beats_hurdle": false,
-    "max_dd": -0.2032,
-    "vol": 0.3533,
-    "sharpe": 0.328
+    "cagr": 0.108,
+    "excess": 0.0704,
+    "beats_hurdle": true,
+    "max_dd": -0.2691,
+    "vol": 0.3381,
+    "sharpe": 0.468
    },
    "spy": {
-    "cagr": 0.0959,
-    "excess": 0.0584,
+    "cagr": 0.1227,
+    "excess": 0.0851,
     "beats_hurdle": true,
     "max_dd": -0.0864,
-    "vol": 0.1231,
-    "sharpe": 0.804
+    "vol": 0.1254,
+    "sharpe": 0.985
    }
   },
   {
    "label": "3y",
    "blend": {
-    "cagr": 0.1946,
-    "excess": 0.1508,
+    "cagr": 0.1825,
+    "excess": 0.1388,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.124,
-    "sharpe": 1.498
+    "vol": 0.1254,
+    "sharpe": 1.402
    },
    "rotation": {
-    "cagr": 0.5027,
-    "excess": 0.4588,
+    "cagr": 0.4517,
+    "excess": 0.4079,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.4106,
-    "sharpe": 1.199
+    "vol": 0.4152,
+    "sharpe": 1.107
    },
    "spy": {
-    "cagr": 0.1861,
-    "excess": 0.1423,
+    "cagr": 0.1872,
+    "excess": 0.1435,
     "beats_hurdle": true,
     "max_dd": -0.1713,
-    "vol": 0.1397,
-    "sharpe": 1.293
+    "vol": 0.1399,
+    "sharpe": 1.299
    }
   },
   {
    "label": "5y",
    "blend": {
-    "cagr": 0.0921,
-    "excess": 0.053,
+    "cagr": 0.0881,
+    "excess": 0.0488,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.1045,
-    "sharpe": 0.896
+    "vol": 0.1052,
+    "sharpe": 0.855
    },
    "rotation": {
-    "cagr": 0.1571,
-    "excess": 0.118,
+    "cagr": 0.1423,
+    "excess": 0.103,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.3462,
-    "sharpe": 0.594
+    "vol": 0.3487,
+    "sharpe": 0.555
    },
    "spy": {
-    "cagr": 0.0949,
-    "excess": 0.0558,
+    "cagr": 0.0998,
+    "excess": 0.0605,
     "beats_hurdle": true,
     "max_dd": -0.248,
-    "vol": 0.1634,
-    "sharpe": 0.637
+    "vol": 0.1637,
+    "sharpe": 0.663
    }
   },
   {
    "label": "10y",
    "blend": {
-    "cagr": 0.0855,
-    "excess": 0.0607,
+    "cagr": 0.0828,
+    "excess": 0.058,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.0977,
-    "sharpe": 0.889
+    "vol": 0.0982,
+    "sharpe": 0.86
    },
    "rotation": {
-    "cagr": 0.1917,
-    "excess": 0.167,
+    "cagr": 0.1813,
+    "excess": 0.1565,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.3243,
-    "sharpe": 0.702
+    "vol": 0.3259,
+    "sharpe": 0.673
    },
    "spy": {
-    "cagr": 0.129,
-    "excess": 0.1042,
+    "cagr": 0.1304,
+    "excess": 0.1055,
     "beats_hurdle": true,
     "max_dd": -0.3223,
-    "vol": 0.1719,
-    "sharpe": 0.793
+    "vol": 0.172,
+    "sharpe": 0.8
    }
   },
   {
    "label": "Full",
    "blend": {
-    "cagr": 0.0615,
-    "excess": 0.0444,
+    "cagr": 0.06,
+    "excess": 0.0428,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.0822,
-    "sharpe": 0.768
+    "vol": 0.0824,
+    "sharpe": 0.748
    },
    "rotation": {
-    "cagr": 0.1409,
-    "excess": 0.1238,
+    "cagr": 0.1352,
+    "excess": 0.118,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.2734,
-    "sharpe": 0.619
+    "vol": 0.2742,
+    "sharpe": 0.6
    },
    "spy": {
-    "cagr": 0.087,
-    "excess": 0.0698,
+    "cagr": 0.0882,
+    "excess": 0.0711,
     "beats_hurdle": true,
     "max_dd": -0.5591,
     "vol": 0.1775,
-    "sharpe": 0.56
+    "sharpe": 0.567
    }
   }
  ],
@@ -5723,10 +5728,66 @@
    "2025-04-25"
   ]
  ],
- "n_trades_total": 3742,
+ "n_trades_total": 3750,
  "trades_per_week": 3.44,
  "pct_weeks_in_cash": 18.2,
  "ledger_recent": [
+  {
+   "date": "2026-11-13",
+   "side": "buy",
+   "sym": "ROST",
+   "name": "Ross Stores Inc",
+   "sector": "Consumer Discretionary"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "buy",
+   "sym": "DELL",
+   "name": "Dell Technologies Inc Class C",
+   "sector": "Information Technology"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "buy",
+   "sym": "CSX",
+   "name": "CSX Corp",
+   "sector": "Industrials"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "buy",
+   "sym": "ABNB",
+   "name": "Airbnb Inc",
+   "sector": "Consumer Discretionary"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "sell",
+   "sym": "OKTA",
+   "name": "Okta Inc",
+   "sector": "Information Technology"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "sell",
+   "sym": "NEM",
+   "name": "Newmont Corp",
+   "sector": "Materials"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "sell",
+   "sym": "DE",
+   "name": "Deere & Co",
+   "sector": "Industrials"
+  },
+  {
+   "date": "2026-11-13",
+   "side": "sell",
+   "sym": "DAL",
+   "name": "Delta Air Lines Inc",
+   "sector": "Industrials"
+  },
   {
    "date": "2026-11-06",
    "side": "buy",
@@ -8470,77 +8531,26 @@
    "sym": "DHI",
    "name": "D.R. Horton Inc",
    "sector": "Consumer Discretionary"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "buy",
-   "sym": "TT",
-   "name": "Trane Technologies plc",
-   "sector": "Industrials"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "buy",
-   "sym": "NU",
-   "name": "Nu Holdings Ltd",
-   "sector": "Financials"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "buy",
-   "sym": "META",
-   "name": "Meta Platforms Inc",
-   "sector": "Communication Services"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "buy",
-   "sym": "FICO",
-   "name": "Fair Isaac Corp",
-   "sector": "Information Technology"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "buy",
-   "sym": "DHI",
-   "name": "D.R. Horton Inc",
-   "sector": "Consumer Discretionary"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "sell",
-   "sym": "VRT",
-   "name": "Vertiv Holdings Co",
-   "sector": "Industrials"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "sell",
-   "sym": "MSTR",
-   "name": "Strategy Inc",
-   "sector": "Information Technology"
-  },
-  {
-   "date": "2024-09-06",
-   "side": "sell",
-   "sym": "HOOD",
-   "name": "Robinhood Markets Inc",
-   "sector": "Financials"
   }
  ],
  "current": {
-  "asof": "2026-11-06",
-  "breadth": 0.407,
+  "asof": "2026-11-13",
+  "breadth": 0.44,
   "picks": [
    {
-    "sym": "DAL",
-    "name": "Delta Air Lines Inc",
+    "sym": "ABNB",
+    "name": "Airbnb Inc",
+    "sector": "Consumer Discretionary"
+   },
+   {
+    "sym": "CSX",
+    "name": "CSX Corp",
     "sector": "Industrials"
    },
    {
-    "sym": "DE",
-    "name": "Deere & Co",
-    "sector": "Industrials"
+    "sym": "DELL",
+    "name": "Dell Technologies Inc Class C",
+    "sector": "Information Technology"
    },
    {
     "sym": "HPE",
@@ -8563,14 +8573,9 @@
     "sector": "Health Care"
    },
    {
-    "sym": "NEM",
-    "name": "Newmont Corp",
-    "sector": "Materials"
-   },
-   {
-    "sym": "OKTA",
-    "name": "Okta Inc",
-    "sector": "Information Technology"
+    "sym": "ROST",
+    "name": "Ross Stores Inc",
+    "sector": "Consumer Discretionary"
    },
    {
     "sym": "TGT",

@@ -290,7 +290,29 @@
    "invested": 1.0,
    "rot_ret": 0.016535,
    "bill_ret": 0.000767
+  },
+  {
+   "date": "2026-11-13",
+   "nav_rot": 82.6277,
+   "nav_blend": 95.6593,
+   "w_eff": 0.2819,
+   "picks": [
+    "ABNB",
+    "CSX",
+    "DELL",
+    "HPE",
+    "ILMN",
+    "MPC",
+    "MRNA",
+    "ROST",
+    "TGT",
+    "VLO"
+   ],
+   "breadth": 0.44,
+   "invested": 1.0,
+   "rot_ret": -0.097617,
+   "bill_ret": 0.000791
   }
  ],
- "last_run_utc": "2026-11-16T00:28:59.214526+00:00"
+ "last_run_utc": "2026-11-21T00:31:55.650912+00:00"
 }
