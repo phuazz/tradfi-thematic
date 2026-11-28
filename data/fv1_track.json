@@ -312,7 +312,29 @@
    "invested": 1.0,
    "rot_ret": -0.097617,
    "bill_ret": 0.000791
+  },
+  {
+   "date": "2026-11-20",
+   "nav_rot": 86.3246,
+   "nav_blend": 96.9201,
+   "w_eff": 0.2907,
+   "picks": [
+    "ABNB",
+    "CSX",
+    "EBAY",
+    "HPE",
+    "ILMN",
+    "MPC",
+    "MRNA",
+    "OKTA",
+    "TGT",
+    "VLO"
+   ],
+   "breadth": 0.302,
+   "invested": 1.0,
+   "rot_ret": 0.044741,
+   "bill_ret": 0.000791
   }
  ],
- "last_run_utc": "2026-11-21T00:31:55.650912+00:00"
+ "last_run_utc": "2026-11-28T00:31:57.708768+00:00"
 }
