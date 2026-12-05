@@ -1,5 +1,5 @@
 {
- "computed_at_utc": "2026-11-28T00:32:56.399162+00:00",
+ "computed_at_utc": "2026-12-05T00:34:24.923303+00:00",
  "label": "SEEN data - the record of the design, not validation; cash-equity basis, dividends excluded",
  "w": 0.3,
  "margin": 0.02,
@@ -1093,7 +1093,8 @@
   "2026-10-30",
   "2026-11-06",
   "2026-11-13",
-  "2026-11-20"
+  "2026-11-20",
+  "2026-11-27"
  ],
  "equity": {
   "rotation": [
@@ -2186,7 +2187,8 @@
    15.50733,
    15.76376,
    14.22494,
-   14.86138
+   14.86138,
+   15.81232
   ],
   "blend": [
    1.00721,
@@ -3278,7 +3280,8 @@
    3.46728,
    3.48634,
    3.38505,
-   3.42966
+   3.42966,
+   3.49538
   ],
   "hurdle": [
    1.00117,
@@ -4370,7 +4373,8 @@
    2.16255,
    2.16504,
    2.16759,
-   2.17013
+   2.17013,
+   2.17269
   ],
   "spy": [
    1.0,
@@ -5462,160 +5466,161 @@
    5.88384,
    5.72477,
    5.87333,
-   5.37068
+   5.37068,
+   5.67051
   ]
  },
  "stats": {
   "rotation": {
-   "cagr": 0.1374,
+   "cagr": 0.1406,
    "max_dd": -0.4602,
-   "sharpe": 0.607
+   "sharpe": 0.617
   },
   "blend": {
-   "cagr": 0.0606,
+   "cagr": 0.0615,
    "max_dd": -0.1511,
-   "sharpe": 0.755
+   "sharpe": 0.765
   },
   "spy": {
-   "cagr": 0.0835,
+   "cagr": 0.0862,
    "max_dd": -0.5591,
-   "sharpe": 0.54
+   "sharpe": 0.554
   }
  },
  "horizons": [
   {
    "label": "1y",
    "blend": {
-    "cagr": 0.0426,
-    "excess": 0.005,
+    "cagr": 0.043,
+    "excess": 0.0053,
     "beats_hurdle": false,
     "max_dd": -0.0819,
-    "vol": 0.094,
-    "sharpe": 0.49
+    "vol": 0.0941,
+    "sharpe": 0.494
    },
    "rotation": {
-    "cagr": 0.0217,
-    "excess": -0.016,
+    "cagr": 0.0194,
+    "excess": -0.0183,
     "beats_hurdle": false,
     "max_dd": -0.2691,
-    "vol": 0.3142,
-    "sharpe": 0.223
+    "vol": 0.3137,
+    "sharpe": 0.216
    },
    "spy": {
-    "cagr": 0.0467,
-    "excess": 0.0091,
-    "beats_hurdle": false,
+    "cagr": 0.0657,
+    "excess": 0.028,
+    "beats_hurdle": true,
     "max_dd": -0.114,
-    "vol": 0.1518,
-    "sharpe": 0.376
+    "vol": 0.1575,
+    "sharpe": 0.483
    }
   },
   {
    "label": "3y",
    "blend": {
-    "cagr": 0.1852,
-    "excess": 0.1415,
+    "cagr": 0.187,
+    "excess": 0.1434,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.1255,
-    "sharpe": 1.418
+    "vol": 0.1257,
+    "sharpe": 1.429
    },
    "rotation": {
-    "cagr": 0.4641,
-    "excess": 0.4204,
+    "cagr": 0.4726,
+    "excess": 0.429,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.4156,
-    "sharpe": 1.127
+    "vol": 0.4163,
+    "sharpe": 1.14
    },
    "spy": {
-    "cagr": 0.1485,
-    "excess": 0.1049,
+    "cagr": 0.1663,
+    "excess": 0.1227,
     "beats_hurdle": true,
     "max_dd": -0.1713,
-    "vol": 0.149,
-    "sharpe": 1.006
+    "vol": 0.1521,
+    "sharpe": 1.089
    }
   },
   {
    "label": "5y",
    "blend": {
-    "cagr": 0.0974,
-    "excess": 0.0579,
+    "cagr": 0.1047,
+    "excess": 0.0651,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.1044,
-    "sharpe": 0.942
+    "vol": 0.1045,
+    "sharpe": 1.006
    },
    "rotation": {
-    "cagr": 0.1768,
-    "excess": 0.1374,
+    "cagr": 0.2033,
+    "excess": 0.1637,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.346,
-    "sharpe": 0.643
+    "vol": 0.3463,
+    "sharpe": 0.707
    },
    "spy": {
-    "cagr": 0.0849,
-    "excess": 0.0455,
+    "cagr": 0.0994,
+    "excess": 0.0598,
     "beats_hurdle": true,
     "max_dd": -0.248,
-    "vol": 0.168,
-    "sharpe": 0.569
+    "vol": 0.1697,
+    "sharpe": 0.644
    }
   },
   {
    "label": "10y",
    "blend": {
-    "cagr": 0.0832,
-    "excess": 0.0583,
+    "cagr": 0.0855,
+    "excess": 0.0605,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.0982,
-    "sharpe": 0.863
+    "vol": 0.0984,
+    "sharpe": 0.883
    },
    "rotation": {
-    "cagr": 0.1827,
-    "excess": 0.1578,
+    "cagr": 0.1908,
+    "excess": 0.1658,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.326,
-    "sharpe": 0.677
+    "vol": 0.3265,
+    "sharpe": 0.697
    },
    "spy": {
-    "cagr": 0.1212,
-    "excess": 0.0963,
+    "cagr": 0.1239,
+    "excess": 0.0989,
     "beats_hurdle": true,
     "max_dd": -0.3223,
-    "vol": 0.1742,
-    "sharpe": 0.745
+    "vol": 0.1748,
+    "sharpe": 0.757
    }
   },
   {
    "label": "Full",
    "blend": {
-    "cagr": 0.0606,
-    "excess": 0.0434,
+    "cagr": 0.0615,
+    "excess": 0.0443,
     "beats_hurdle": true,
     "max_dd": -0.1511,
-    "vol": 0.0824,
-    "sharpe": 0.755
+    "vol": 0.0825,
+    "sharpe": 0.765
    },
    "rotation": {
-    "cagr": 0.1374,
-    "excess": 0.1202,
+    "cagr": 0.1406,
+    "excess": 0.1234,
     "beats_hurdle": true,
     "max_dd": -0.4602,
-    "vol": 0.2742,
-    "sharpe": 0.607
+    "vol": 0.2744,
+    "sharpe": 0.617
    },
    "spy": {
-    "cagr": 0.0835,
-    "excess": 0.0663,
+    "cagr": 0.0862,
+    "excess": 0.069,
     "beats_hurdle": true,
     "max_dd": -0.5591,
-    "vol": 0.1784,
-    "sharpe": 0.54
+    "vol": 0.1787,
+    "sharpe": 0.554
    }
   }
  ],
@@ -5733,10 +5738,24 @@
    "2025-04-25"
   ]
  ],
- "n_trades_total": 3754,
+ "n_trades_total": 3756,
  "trades_per_week": 3.44,
- "pct_weeks_in_cash": 18.2,
+ "pct_weeks_in_cash": 18.1,
  "ledger_recent": [
+  {
+   "date": "2026-11-27",
+   "side": "buy",
+   "sym": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "sector": "Information Technology"
+  },
+  {
+   "date": "2026-11-27",
+   "side": "sell",
+   "sym": "HPE",
+   "name": "Hewlett Packard Enterprise Co",
+   "sector": "Information Technology"
+  },
   {
    "date": "2026-11-20",
    "side": "buy",
@@ -8522,25 +8541,11 @@
    "sym": "CEG",
    "name": "Constellation Energy Corp",
    "sector": "Utilities"
-  },
-  {
-   "date": "2024-09-13",
-   "side": "buy",
-   "sym": "APP",
-   "name": "AppLovin Corp",
-   "sector": "Communication Services"
-  },
-  {
-   "date": "2024-09-13",
-   "side": "sell",
-   "sym": "TT",
-   "name": "Trane Technologies plc",
-   "sector": "Industrials"
   }
  ],
  "current": {
-  "asof": "2026-11-20",
-  "breadth": 0.302,
+  "asof": "2026-11-27",
+  "breadth": 0.371,
   "picks": [
    {
     "sym": "ABNB",
@@ -8556,11 +8561,6 @@
     "sym": "EBAY",
     "name": "eBay Inc",
     "sector": "Consumer Discretionary"
-   },
-   {
-    "sym": "HPE",
-    "name": "Hewlett Packard Enterprise Co",
-    "sector": "Information Technology"
    },
    {
     "sym": "ILMN",
@@ -8580,6 +8580,11 @@
    {
     "sym": "OKTA",
     "name": "Okta Inc",
+    "sector": "Information Technology"
+   },
+   {
+    "sym": "PANW",
+    "name": "Palo Alto Networks Inc",
     "sector": "Information Technology"
    },
    {
