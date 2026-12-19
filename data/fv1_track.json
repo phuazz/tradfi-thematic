@@ -378,7 +378,29 @@
    "invested": 1.0,
    "rot_ret": -0.068409,
    "bill_ret": 0.000809
+  },
+  {
+   "date": "2026-12-11",
+   "nav_rot": 88.7411,
+   "nav_blend": 97.8876,
+   "w_eff": 0.2925,
+   "picks": [
+    "ABNB",
+    "CRWD",
+    "HUM",
+    "MAR",
+    "MPC",
+    "MRNA",
+    "OKTA",
+    "TGT",
+    "TRV",
+    "VLO"
+   ],
+   "breadth": 0.306,
+   "invested": 1.0,
+   "rot_ret": 0.03712,
+   "bill_ret": 0.000814
   }
  ],
- "last_run_utc": "2026-12-12T00:32:12.372044+00:00"
+ "last_run_utc": "2026-12-19T13:03:52.705186+00:00"
 }
